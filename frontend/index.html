@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Voicentify.ai — AI-Powered Voice Agent Platform</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+
+    <!-- ── Hero ─────────────────────────────────────────────────────── -->
+    <section class="hero">
+      <div class="inner">
+        <div class="hero-badge">Now in Early Access</div>
+        <h1 class="hero-title">Voicentify.ai</h1>
+        <p class="hero-tagline">AI-Powered Voice Agent Platform for Small Businesses</p>
+        <p class="hero-sub">Stop winging your sales calls. Generate professional, personalized call scripts in seconds — so every call sounds like your best call.</p>
+        <a href="#demo" class="btn-primary">Try the Demo</a>
+      </div>
+    </section>
+
+    <!-- ── How It Works ──────────────────────────────────────────────── -->
+    <section class="how-it-works">
+      <div class="inner">
+        <h2 class="section-title">How It Works</h2>
+        <p class="section-sub">Three steps to your perfect call script</p>
+        <div class="steps">
+          <div class="step">
+            <div class="step-number">1</div>
+            <h3>Fill in the Details</h3>
+            <p>Enter your business name, business type, customer name, and the purpose of your call.</p>
+          </div>
+          <div class="step-divider" aria-hidden="true"></div>
+          <div class="step">
+            <div class="step-number">2</div>
+            <h3>AI Generates Your Script</h3>
+            <p>Our AI crafts a tailored greeting, purpose statement, key message, and closing — in seconds.</p>
+          </div>
+          <div class="step-divider" aria-hidden="true"></div>
+          <div class="step">
+            <div class="step-number">3</div>
+            <h3>Use It on Your Next Call</h3>
+            <p>Copy the script, pick up the phone, and deliver a confident, professional pitch every time.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Live Demo ─────────────────────────────────────────────────── -->
+    <section class="demo-section" id="demo">
+      <div class="inner">
+        <h2 class="section-title">Live Demo</h2>
+        <p class="section-sub">Try it right now — no sign-up required</p>
+
+        <div class="demo-card">
+          <form id="scriptForm">
+            <div class="form-group">
+              <label for="business_name">Business Name</label>
+              <input type="text" id="business_name" placeholder="Sharma Tailors" required />
+            </div>
+
+            <div class="form-group">
+              <label for="business_type">Business Type</label>
+              <input type="text" id="business_type" placeholder="Tailor shop" required />
+            </div>
+
+            <div class="form-group">
+              <label for="customer_name">Customer Name</label>
+              <input type="text" id="customer_name" placeholder="Rajesh" required />
+            </div>
+
+            <div class="form-group">
+              <label for="call_purpose">Call Purpose</label>
+              <textarea id="call_purpose" placeholder="Order is ready for pick up" required></textarea>
+            </div>
+
+            <button type="submit" id="generateBtn">Generate Script</button>
+          </form>
+
+          <div id="output" class="output hidden">
+            <h2>Generated Script</h2>
+
+            <div class="script-section">
+              <h3>Greeting</h3>
+              <p id="greeting"></p>
+            </div>
+
+            <div class="script-section">
+              <h3>Purpose</h3>
+              <p id="purpose"></p>
+            </div>
+
+            <div class="script-section">
+              <h3>Key Message</h3>
+              <p id="key_message"></p>
+            </div>
+
+            <div class="script-section">
+              <h3>Closing</h3>
+              <p id="closing"></p>
+            </div>
+
+            <button id="copyBtn">Copy to Clipboard</button>
+          </div>
+
+          <div id="loader" class="loader hidden">Generating your script...</div>
+          <div id="errorMsg" class="error hidden"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Pricing Preview ───────────────────────────────────────────── -->
+    <section class="pricing">
+      <div class="inner">
+        <h2 class="section-title">Simple Pricing</h2>
+        <p class="section-sub">Plans that grow with your business</p>
+        <div class="pricing-grid">
+          <div class="pricing-card">
+            <div class="plan-name">Starter</div>
+            <div class="plan-price">$9<span>/mo</span></div>
+            <ul class="plan-features">
+              <li>50 scripts / month</li>
+              <li>Basic customization</li>
+              <li>Email support</li>
+            </ul>
+            <a href="#early-access" class="btn-outline">Get Started</a>
+          </div>
+
+          <div class="pricing-card pricing-card--featured">
+            <div class="plan-badge">Most Popular</div>
+            <div class="plan-name">Growth</div>
+            <div class="plan-price">$29<span>/mo</span></div>
+            <ul class="plan-features">
+              <li>250 scripts / month</li>
+              <li>Tone &amp; style controls</li>
+              <li>Script history</li>
+              <li>Priority support</li>
+            </ul>
+            <a href="#early-access" class="btn-primary">Get Started</a>
+          </div>
+
+          <div class="pricing-card">
+            <div class="plan-name">Pro</div>
+            <div class="plan-price">$79<span>/mo</span></div>
+            <ul class="plan-features">
+              <li>Unlimited scripts</li>
+              <li>Team seats (up to 5)</li>
+              <li>CRM integrations</li>
+              <li>Dedicated support</li>
+            </ul>
+            <a href="#early-access" class="btn-outline">Get Started</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Early Access ──────────────────────────────────────────────── -->
+    <section class="early-access" id="early-access">
+      <div class="inner">
+        <h2 class="section-title section-title--light">Join the Waitlist</h2>
+        <p class="section-sub section-sub--light">Be first to get access when we launch — early members get 3 months free on any plan.</p>
+
+        <div class="waitlist-card">
+          <form id="waitlistForm">
+            <div class="form-group">
+              <label for="lead_name">Your Name</label>
+              <input type="text" id="lead_name" placeholder="Amit Sharma" required />
+            </div>
+
+            <div class="form-group">
+              <label for="lead_business_type">Business Type</label>
+              <input type="text" id="lead_business_type" placeholder="e.g. Tailor shop, Bakery, Salon…" required />
+            </div>
+
+            <div class="form-group">
+              <label for="lead_email">Email Address</label>
+              <input type="email" id="lead_email" placeholder="amit@example.com" required />
+            </div>
+
+            <button type="submit" id="waitlistBtn">Join Waitlist</button>
+          </form>
+
+          <div id="waitlistSuccess" class="waitlist-success hidden"></div>
+          <div id="waitlistError" class="error hidden"></div>
+          <div id="waitlistLoader" class="loader hidden">Saving your spot...</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Footer ────────────────────────────────────────────────────── -->
+    <footer class="footer">
+      <div class="inner">
+        <p>&copy; 2026 Voicentify.ai &mdash; Built for the small business owner who picks up the phone.</p>
+      </div>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>
